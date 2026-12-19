@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- SY -->
+    <background android:drawable="@color/mangax_launcher_background"/>
+    <foreground android:drawable="@drawable/ic_mangax"/>
+    <monochrome android:drawable="@drawable/ic_mangax" />
+    <!-- SY -->
+</adaptive-icon>

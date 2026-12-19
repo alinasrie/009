@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SY-specific file -->
+<resources>
+    <color name="mangax_primary">#FFB2C2</color>
+    <color name="mangax_onPrimary">#5F001C</color>
+    <color name="mangax_primaryContainer">#A11037</color>
+    <color name="mangax_onPrimaryContainer">#FFFFFF</color>
+    <color name="mangax_secondary">#FFB2C2</color>
+    <color name="mangax_onSecondary">#5F001C</color>
+    <color name="mangax_secondaryContainer">#84102F</color>
+    <color name="mangax_onSecondaryContainer">#FFFFFF</color>
+    <color name="mangax_tertiary">#E8C08E</color>
+    <color name="mangax_onTertiary">#3D260F</color>
+    <color name="mangax_tertiaryContainer">#59402A</color>
+    <color name="mangax_onTertiaryContainer">#FFE0C0</color>
+    <color name="mangax_error">#FFB4AB</color>
+    <color name="mangax_onError">#690005</color>
+    <color name="mangax_errorContainer">#93000A</color>
+    <color name="mangax_onErrorContainer">#FFDAD6</color>
+    <color name="mangax_background">#241116</color>
+    <color name="mangax_onBackground">#FADDE4</color>
+    <color name="mangax_surface">#241116</color>
+    <color name="mangax_onSurface">#FADDE4</color>
+    <color name="mangax_surfaceVariant">#3E252E</color>
+    <color name="mangax_onSurfaceVariant">#E7C4CE</color>
+    <color name="mangax_outline">#AE8A96</color>
+    <color name="mangax_outlineVariant">#5C3F49</color>
+    <color name="mangax_scrim">#000000</color>
+    <color name="mangax_inverseSurface">#FADDE4</color>
+    <color name="mangax_inverseOnSurface">#3E252E</color>
+    <color name="mangax_inversePrimary">#A11037</color>
+    <color name="mangax_surfaceDim">#1F0D12</color>
+    <color name="mangax_surfaceBright">#3E2830</color>
+    <color name="mangax_surfaceContainerLowest">#19070B</color>
+    <color name="mangax_surfaceContainerLow">#2A141B</color>
+    <color name="mangax_surfaceContainer">#2E1820</color>
+    <color name="mangax_surfaceContainerHigh">#3B212B</color>
+    <color name="mangax_surfaceContainerHighest">#472B36</color>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- SY -->
+    <item
+        android:maxHeight="72dp"
+        android:drawable="@drawable/ic_mangax_splash"
+        android:gravity="center" />
+    <!-- SY -->
+
+</layer-list>

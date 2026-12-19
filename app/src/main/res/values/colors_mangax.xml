@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SY-specific file -->
+<resources>
+    <color name="mangax_primary">#A11037</color>
+    <color name="mangax_onPrimary">#FFFFFF</color>
+    <color name="mangax_primaryContainer">#F3C7D0</color>
+    <color name="mangax_onPrimaryContainer">#41000F</color>
+    <color name="mangax_secondary">#A11037</color>
+    <color name="mangax_onSecondary">#FFFFFF</color>
+    <color name="mangax_secondaryContainer">#F3C7D0</color>
+    <color name="mangax_onSecondaryContainer">#41000F</color>
+    <color name="mangax_tertiary">#7A4A2B</color>
+    <color name="mangax_onTertiary">#FFFFFF</color>
+    <color name="mangax_tertiaryContainer">#C9A27A</color>
+    <color name="mangax_onTertiaryContainer">#2C1505</color>
+    <color name="mangax_error">#BA1A1A</color>
+    <color name="mangax_onError">#FFFFFF</color>
+    <color name="mangax_errorContainer">#FFDAD6</color>
+    <color name="mangax_onErrorContainer">#410002</color>
+    <color name="mangax_background">#FFF8F9</color>
+    <color name="mangax_onBackground">#2A1119</color>
+    <color name="mangax_surface">#FFF8F9</color>
+    <color name="mangax_onSurface">#2A1119</color>
+    <color name="mangax_surfaceVariant">#F3DDE2</color>
+    <color name="mangax_onSurfaceVariant">#594047</color>
+    <color name="mangax_outline">#8C6E77</color>
+    <color name="mangax_outlineVariant">#E1C2CB</color>
+    <color name="mangax_scrim">#000000</color>
+    <color name="mangax_inverseSurface">#3D222C</color>
+    <color name="mangax_inverseOnSurface">#FFF0F3</color>
+    <color name="mangax_inversePrimary">#FFB2C2</color>
+    <color name="mangax_surfaceDim">#F0DADD</color>
+    <color name="mangax_surfaceBright">#FFFFFF</color>
+    <color name="mangax_surfaceContainerLowest">#FFFFFF</color>
+    <color name="mangax_surfaceContainerLow">#FFF0F2</color>
+    <color name="mangax_surfaceContainer">#FFEDF0</color>
+    <color name="mangax_surfaceContainerHigh">#FCE4E9</color>
+    <color name="mangax_surfaceContainerHighest">#F7D6DE</color>
+    <color name="mangax_launcher_background">#A11037</color>
+</resources>
